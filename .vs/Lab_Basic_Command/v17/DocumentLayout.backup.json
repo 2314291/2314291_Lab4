@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|c:\\users\\phuctho\\downloads\\lab_basic_command\\lab_basic_command\\lab_basic_command\\diary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\diary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\rolelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\rolelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\categoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\categoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\categoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\categoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\accountmanagerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\accountmanagerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\accountmanagerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\accountmanagerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|c:\\users\\phuctho\\downloads\\lab_basic_command\\lab_basic_command\\lab_basic_command\\billdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\billdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|c:\\users\\phuctho\\downloads\\lab_basic_command\\lab_basic_command\\lab_basic_command\\billdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\billdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|c:\\users\\phuctho\\downloads\\lab_basic_command\\lab_basic_command\\lab_basic_command\\billsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\billsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\billsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\billsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|c:\\users\\phuctho\\downloads\\lab_basic_command\\lab_basic_command\\lab_basic_command\\billsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\billsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\rolelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\rolelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\accountmanagerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\accountmanagerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\lab_basic_command\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF16C6AE-9488-420A-BC9E-16993E9A3488}|Lab_Basic_Command\\Lab_Basic_Command.csproj|solutionrelative:lab_basic_command\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\CategoryForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\CategoryForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\CategoryForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\CategoryForm.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAAawD0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:08:23.803Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FoodForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\FoodForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\FoodForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\FoodForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\FoodForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:08:23.747Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\MainForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\MainForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\MainForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\MainForm.cs",
+              "ViewState": "AgIAAMUBAAAAAAAAAAAawM4BAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:09:28.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\RoleListForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\RoleListForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\RoleListForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\RoleListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:16:15.786Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Diary.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\Diary.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\Diary.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\Diary.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\Diary.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:41:10.654Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\MainForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\MainForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\MainForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:35:48.812Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\CategoryForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\CategoryForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\CategoryForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\CategoryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:08:23.808Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\Program.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\Program.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\Program.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:28:45.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\AccountManagerForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\AccountManagerForm.cs",
+              "ViewState": "AgIAADACAAAAAAAAAAAAwD0CAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:45:29.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountManagerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\AccountManagerForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\AccountManagerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:39:34.411Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BillDetailsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillDetailsForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\BillDetailsForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillDetailsForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\BillDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:16:08.297Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BillsForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\BillsForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\BillsForm.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAwJsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:48:29.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BillDetailsForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillDetailsForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\BillDetailsForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillDetailsForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\BillDetailsForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwGYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:27:00.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BillsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\BillsForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.cs [Design]",
+              "RelativeToolTip": "Lab_Basic_Command\\BillsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:35:48.56Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BillsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\BillsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\BillsForm.Designer.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\BillsForm.Designer.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAQwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:59:20.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoleListForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\RoleListForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\RoleListForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\RoleListForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\RoleListForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:16:58.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountManagerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\AccountManagerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\AccountManagerForm.Designer.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\AccountManagerForm.Designer.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAlwLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:51:58.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FoodForm.cs",
+              "DocumentMoniker": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\FoodForm.cs",
+              "RelativeDocumentMoniker": "Lab_Basic_Command\\FoodForm.cs",
+              "ToolTip": "C:\\Users\\PhucTho\\Downloads\\Lab_Basic_Command\\Lab_Basic_Command\\Lab_Basic_Command\\FoodForm.cs",
+              "RelativeToolTip": "Lab_Basic_Command\\FoodForm.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAApwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:08:22.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
